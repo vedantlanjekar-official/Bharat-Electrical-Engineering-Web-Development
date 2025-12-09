@@ -409,6 +409,6 @@ This is a private project for Bharat Electrical & Engineering. For suggestions o
 
 For more information, visit the website or contact the company directly.
 
-<img width="2538" height="7589" alt="1" src="https://github.com/user-attachments/assets/8d734659-d9e2-4491-aa8c-5e4bebb873be" />
+
 
 
